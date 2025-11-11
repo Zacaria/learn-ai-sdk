@@ -1,0 +1,11 @@
+{
+  "recipe": {
+    "name": "Pasta",
+    "ingredients": [
+      { "name": "Pasta", "quantity": "500g" },
+      { "name": "Tomato sauce", "quantity": "200g" },
+      { "name": "Cheese", "quantity": "100g" }
+    ],
+    "steps": ["Cook pasta", "Add tomato sauce", "Add cheese"]
+  }
+}

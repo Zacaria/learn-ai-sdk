@@ -1,0 +1,29 @@
+{
+  "name": "learn-ai-sdk",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.21.0",
+  "dependencies": {
+    "@ai-sdk/amazon-bedrock": "^3.0.54",
+    "@ai-sdk/anthropic": "^2.0.43",
+    "@ai-sdk/openai": "^2.0.64",
+    "@ai-sdk/openai-compatible": "^1.0.27",
+    "@hono/node-server": "^1.19.6",
+    "ai": "^5.0.90",
+    "dotenv": "^17.2.3",
+    "hono": "^4.10.4",
+    "ollama-ai-provider-v2": "^1.5.3",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0"
+  }
+}

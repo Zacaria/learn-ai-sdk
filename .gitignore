@@ -1,0 +1,61 @@
+# Node dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.vercel/
+.svelte-kit/
+.serverless/
+
+# Test coverage and tooling caches
+coverage/
+.nyc_output/
+.playwright/
+.vitest/
+
+# TypeScript
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Caches
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local history
+.history/
+
+# Temporary directories
+tmp/
+temp/
+.tmp/
+
